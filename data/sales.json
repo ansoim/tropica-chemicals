@@ -6,11 +6,11 @@
   "salespeople": [
     {
       "awaiting": 4,
-      "closed": 26,
+      "closed": 27,
       "entries": 46,
       "name": "Koffi",
       "open": 12,
-      "sales": 77074200
+      "sales": 77599200
     },
     {
       "awaiting": 1,
@@ -47,11 +47,11 @@
   ],
   "totals": {
     "awaiting": 13,
-    "closed": 73,
+    "closed": 74,
     "entries": 137,
     "open": 33,
-    "sales": 171381570,
+    "sales": 171906570,
     "target": 197300000
   },
-  "updatedAt": "2026-11-30T16:21:47.968Z"
+  "updatedAt": "2026-11-30T16:23:00.729Z"
 }
