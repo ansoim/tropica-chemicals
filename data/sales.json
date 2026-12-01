@@ -6,11 +6,11 @@
   "salespeople": [
     {
       "awaiting": 0,
-      "closed": 0,
-      "entries": 0,
+      "closed": 1,
+      "entries": 1,
       "name": "Koffi",
       "open": 0,
-      "sales": 0
+      "sales": 300000
     },
     {
       "awaiting": 0,
@@ -21,12 +21,12 @@
       "sales": 0
     },
     {
-      "awaiting": 8,
-      "closed": 14,
-      "entries": 49,
+      "awaiting": 6,
+      "closed": 2,
+      "entries": 28,
       "name": "AANJH",
-      "open": 20,
-      "sales": 9395000
+      "open": 13,
+      "sales": 5850000
     },
     {
       "awaiting": 0,
@@ -38,20 +38,20 @@
     },
     {
       "awaiting": 0,
-      "closed": 11,
-      "entries": 16,
+      "closed": 0,
+      "entries": 5,
       "name": "MAHESH",
       "open": 0,
-      "sales": 14349370
+      "sales": 0
     }
   ],
   "totals": {
-    "awaiting": 8,
-    "closed": 25,
-    "entries": 65,
-    "open": 20,
-    "sales": 23744370,
+    "awaiting": 6,
+    "closed": 3,
+    "entries": 34,
+    "open": 13,
+    "sales": 6150000,
     "target": 197300000
   },
-  "updatedAt": "2026-12-01T17:01:39.570Z"
+  "updatedAt": "2026-12-01T17:15:59.365Z"
 }
