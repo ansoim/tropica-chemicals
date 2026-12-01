@@ -38,20 +38,20 @@
     },
     {
       "awaiting": 0,
-      "closed": 12,
-      "entries": 17,
+      "closed": 11,
+      "entries": 16,
       "name": "MAHESH",
       "open": 0,
-      "sales": 24740450
+      "sales": 14349370
     }
   ],
   "totals": {
     "awaiting": 13,
-    "closed": 75,
-    "entries": 138,
+    "closed": 74,
+    "entries": 137,
     "open": 33,
-    "sales": 182297650,
+    "sales": 171906570,
     "target": 197300000
   },
-  "updatedAt": "2026-12-01T16:50:19.136Z"
+  "updatedAt": "2026-12-01T16:51:34.816Z"
 }
