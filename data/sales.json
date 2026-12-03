@@ -7,7 +7,7 @@
     {
       "awaiting": 0,
       "closed": 1,
-      "entries": 1,
+      "entries": 2,
       "name": "Koffi",
       "open": 0,
       "sales": 300000
@@ -48,10 +48,10 @@
   "totals": {
     "awaiting": 0,
     "closed": 9,
-    "entries": 19,
+    "entries": 20,
     "open": 0,
     "sales": 13453080,
     "target": 203900000
   },
-  "updatedAt": "2026-12-03T12:34:56.593Z"
+  "updatedAt": "2026-12-03T12:41:14.530Z"
 }
