@@ -39,7 +39,7 @@
     {
       "awaiting": 0,
       "closed": 3,
-      "entries": 8,
+      "entries": 9,
       "name": "MAHESH",
       "open": 0,
       "sales": 12761080
@@ -48,10 +48,10 @@
   "totals": {
     "awaiting": 0,
     "closed": 11,
-    "entries": 21,
+    "entries": 22,
     "open": 0,
     "sales": 13973200,
     "target": 203900000
   },
-  "updatedAt": "2026-12-05T14:33:09.396Z"
+  "updatedAt": "2026-12-07T17:17:08.971Z"
 }
