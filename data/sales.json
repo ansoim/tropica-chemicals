@@ -22,11 +22,11 @@
     },
     {
       "awaiting": 0,
-      "closed": 10,
-      "entries": 15,
+      "closed": 11,
+      "entries": 16,
       "name": "AANJH",
       "open": 0,
-      "sales": 437500
+      "sales": 1537500
     },
     {
       "awaiting": 0,
@@ -47,11 +47,11 @@
   ],
   "totals": {
     "awaiting": 0,
-    "closed": 31,
-    "entries": 41,
+    "closed": 32,
+    "entries": 42,
     "open": 0,
-    "sales": 31167825,
+    "sales": 32267825,
     "target": 203900000
   },
-  "updatedAt": "2026-12-17T12:21:17.990Z"
+  "updatedAt": "2026-12-17T12:23:34.570Z"
 }
