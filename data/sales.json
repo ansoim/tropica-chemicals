@@ -14,11 +14,11 @@
     },
     {
       "awaiting": 0,
-      "closed": 2,
+      "closed": 1,
       "entries": 2,
       "name": "DEEPAK",
       "open": 0,
-      "sales": 485000
+      "sales": 135000
     },
     {
       "awaiting": 0,
@@ -47,11 +47,11 @@
   ],
   "totals": {
     "awaiting": 0,
-    "closed": 32,
+    "closed": 31,
     "entries": 42,
     "open": 0,
-    "sales": 32267825,
+    "sales": 31917825,
     "target": 203900000
   },
-  "updatedAt": "2026-12-17T12:23:34.570Z"
+  "updatedAt": "2026-12-22T08:55:59.869Z"
 }
